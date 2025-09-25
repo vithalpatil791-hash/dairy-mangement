@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Dairy Admin</h2>
+    <ul>
+    <li><a href="index.html">Home</a></li> <!-- New Home link added -->
+      <li><a href="dashboard.html" class="active">Dashboard</a></li> <!-- Dashboard link -->
+      <li><a href="milk-records.html">Milk Records</a></li>
+      <li><a href="customers.html">Customers</a></li>
+      <li><a href="payments.html" class="active">Payments</a></li>
+      <li><a href="staff.html">Staff</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Payments</h1>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Customer</th>
+          <th>Amount</th>
+          <th>Status</th>
+          <th>Date</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Ramesh</td>
+          <td>₹500</td>
+          <td>Paid</td>
+          <td>2025-09-20</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Suresh</td>
+          <td>₹300</td>
+          <td>Pending</td>
+          <td>2025-09-22</td>
+        </tr>
+      </table>
+    </div>
+
+    <form>
+      <h3>Add Payment</h3>
+      <input type="text" placeholder="Customer Name" required>
+      <input type="number" placeholder="Amount" required>
+      <select required>
+        <option value="">Select Status</option>
+        <option>Paid</option>
+        <option>Pending</option>
+      </select>
+      <input type="date" required>
+      <button type="submit">Add Payment</button>
+    </form>
+  </div>
+
+</body>
+</html>

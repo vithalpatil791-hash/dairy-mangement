@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milk Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Dairy Admin</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li> <!-- New Home link added -->
+      <li><a href="dashboard.html" class="active">Dashboard</a></li> <!-- Dashboard link -->
+      <li><a href="milk-records.html" class="active">Milk Records</a></li>
+      <li><a href="customers.html">Customers</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="staff.html">Staff</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Milk Records</h1>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Customer</th>
+          <th>Shift</th>
+          <th>Liters</th>
+          <th>Date</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Ramesh</td>
+          <td>Morning</td>
+          <td>10</td>
+          <td>2025-09-25</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Suresh</td>
+          <td>Evening</td>
+          <td>8</td>
+          <td>2025-09-25</td>
+        </tr>
+      </table>
+    </div>
+
+    <form>
+      <h3>Add Milk Record</h3>
+      <input type="text" placeholder="Customer Name" required>
+      <select required>
+        <option value="">Select Shift</option>
+        <option>Morning</option>
+        <option>Evening</option>
+      </select>
+      <input type="number" placeholder="Liters" required>
+      <input type="date" required>
+      <button type="submit">Add Record</button>
+    </form>
+  </div>
+
+</body>
+</html>

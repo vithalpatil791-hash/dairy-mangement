@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Dairy Admin</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li> <!-- New Home link added -->
+      <li><a href="dashboard.html" class="active">Dashboard</a></li> <!-- Dashboard link -->
+      <li><a href="milk-records.html">Milk Records</a></li>
+      <li><a href="customers.html">Customers</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="staff.html" class="active">Staff</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Staff</h1>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Contact</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Vikas</td>
+          <td>Milk Collector</td>
+          <td>9876543210</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Amit</td>
+          <td>Delivery</td>
+          <td>9123456780</td>
+        </tr>
+      </table>
+    </div>
+
+    <form>
+      <h3>Add Staff</h3>
+      <input type="text" placeholder="Name" required>
+      <input type="text" placeholder="Role" required>
+      <input type="text" placeholder="Contact" required>
+      <button type="submit">Add Staff</button>
+    </form>
+  </div>
+
+</body>
+</html>
